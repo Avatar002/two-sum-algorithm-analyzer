@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>styles/app.qss</file>
+        <file>report/report_template.md</file>
+        <file>icons/app.png</file>
+        <file>icons/chevron-down-dark.png</file>
+        <file>icons/chevron-up-dark.png</file>
+        <file>icons/chevron-down-light.png</file>
+        <file>icons/chevron-up-light.png</file>
+        <file>icons/check-darktheme.png</file>
+        <file>icons/check-lighttheme.png</file>
+        <file>icons/dot-darktheme.png</file>
+        <file>icons/dot-lighttheme.png</file>
+    </qresource>
+</RCC>

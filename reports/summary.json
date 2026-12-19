@@ -1,0 +1,28 @@
+{
+  "benchmark": {
+    "csv": "../data/benchmarks/benchmark_results.csv",
+    "sizes": [
+      {"size":100,"bruteForce":{"averageNs":2044.6,"medianNs":2047},"hashMap":{"averageNs":3559.6,"medianNs":3050},"speedup":0.574},
+      {"size":1000,"bruteForce":{"averageNs":136495.2,"medianNs":136611},"hashMap":{"averageNs":69518.6,"medianNs":60525},"speedup":1.963},
+      {"size":10000,"bruteForce":{"averageNs":13156528.4,"medianNs":13130010},"hashMap":{"averageNs":619631,"medianNs":612564},"speedup":21.232},
+      {"size":50000,"bruteForce":{"averageNs":321727535.6,"medianNs":321703651},"hashMap":{"averageNs":5060144,"medianNs":4732806},"speedup":63.578},
+      {"size":100000,"bruteForce":{"averageNs":1301491969,"medianNs":1291379847},"hashMap":{"averageNs":22443558,"medianNs":21139890},"speedup":57.989}
+    ],
+    "repetitions": 5,
+    "executionOrder": "alternating",
+    "timestamp": "2026-12-09",
+    "timerResolutionNs": 22,
+    "buildType": "Release (optimised)",
+    "compiler": "MSVC 19.52",
+    "seed": 20240607
+  },
+  "tests": {
+    "core_unit_tests": "passed",
+    "gui_smoke_tests": "passed",
+    "total": 528,
+    "passed": 528,
+    "failed": 0,
+    "status": "PASSED",
+    "passPercent": 100
+  }
+}
